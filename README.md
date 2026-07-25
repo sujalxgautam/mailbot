@@ -22,14 +22,14 @@ A GenAI-powered email assistant built with Google ADK, Groq Llama 3.3, and Gmail
 
 ## 📂 Project Structure
 
-mailbot/
-├── app.py              # Streamlit UI
-├── agent.py            # Agent definition and tools
-├── credentials.json    # Google OAuth credentials (excluded from Git)
-├── .env               # Environment variables (excluded from Git)
-├── .gitignore         # Git ignore rules
-├── requirements.txt   # Python dependencies
-└── README.md          # Project documentation
+mailbot\
+├── app.py              # Streamlit UI\
+├── agent.py            # Agent definition and tools\
+├── credentials.json    # Google OAuth credentials (excluded from Git)\
+├── .env               # Environment variables (excluded from Git)\
+├── .gitignore         # Git ignore rules\
+├── requirements.txt   # Python dependencies\
+└── README.md          # Project documentation\
 
 ## 🚀 Setup Instructions
 
