@@ -26,16 +26,17 @@ distro==1.9.0
 docker==7.2.0
 docstring_parser==0.18.0
 durationpy==0.10
-fastapi==0.140.0
+fastapi==0.140.2
 fastuuid==0.14.0
 filelock==3.32.0
 filetype==1.2.0
 frozenlist==1.8.0
 fsspec==2026.6.0
 gitdb==4.0.12
-GitPython==3.1.56
+GitPython==3.1.57
 google-adk==2.5.0
-google-api-core==2.33.0
+google-ai-generativelanguage==0.6.15
+google-api-core==2.25.2
 google-api-python-client==2.198.0
 google-auth==2.56.2
 google-auth-httplib2==0.4.0
@@ -43,6 +44,7 @@ google-auth-oauthlib==1.4.0
 google-cloud-core==2.6.0
 google-cloud-firestore==2.28.0
 google-genai==2.14.0
+google-generativeai==0.8.6
 googleapis-common-protos==1.75.0
 graphviz==0.21
 greenlet==3.5.4
@@ -58,7 +60,7 @@ httpcore==1.0.9
 httplib2==0.32.0
 httptools==0.8.0
 httpx==0.28.1
-huggingface_hub==1.24.0
+huggingface_hub==1.25.1
 idna==3.18
 importlib_metadata==8.9.0
 itsdangerous==2.2.0
@@ -109,7 +111,7 @@ platformdirs==4.11.0
 prometheus_client==0.26.0
 propcache==0.5.2
 proto-plus==1.28.2
-protobuf==7.35.1
+protobuf==6.33.6
 pyarrow==24.0.0
 pyasn1==0.6.4
 pyasn1_modules==0.4.2
@@ -147,7 +149,7 @@ tokenizers==0.23.1
 toml==0.10.2
 toolbox-adk==1.2.0
 toolbox-core==1.1.0
-tqdm==4.69.1
+tqdm==4.70.0
 typing-inspect==0.9.0
 typing-inspection==0.4.2
 typing_extensions==4.16.0

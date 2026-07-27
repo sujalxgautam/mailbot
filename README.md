@@ -1,123 +1,64 @@
-# 📧 MailBot - Sujal(User)'s Email Assistant
+# MailBot - AI Email Assistant
 
-A GenAI-powered email assistant built with Google ADK, Groq Llama 3.3, and Gmail API. This project was created as the final capstone for the GenAI Bootcamp.
+An AI-powered email assistant that writes and sends emails for you using Groq's Llama 3.3 model and Gmail integration.
 
-## 🎯 Features
+## What is MailBot?
 
-- AI-Powered Email Assistant - Uses Groq Llama 3.3 to understand natural language requests
-- Gmail Integration - Send emails directly from your Gmail account
-- OAuth 2.0 Authentication - Secure Google authentication
-- Streamlit UI - Clean and intuitive user interface
-- Email Validation - Checks email format before sending
-- Tech Facts - Shares interesting technology facts
+MailBot is your personal AI email assistant. Just tell it what you want to say, and it will compose a professional email and send it through your Gmail account. Built with Google's Agent Development Kit (ADK).
 
-## 🛠️ Tech Stack
+## Features
 
-- Python 3.10+ - Core programming language
-- Google ADK - Agent Development Kit
-- Groq Llama 3.3 - LLM for natural language understanding
-- Gmail API - Email sending
-- Streamlit - User interface
-- OAuth 2.0 - Authentication
+- 🤖 **AI-Powered Composition**: Let AI write professional emails for you
+- 📧 **Gmail Integration**: Send emails directly from your account
+- 🔐 **Secure Authentication**: Uses Google OAuth 2.0
+- 💬 **Natural Language**: Just describe what you want to say
 
-## 📂 Project Structure
+## Prerequisites
 
-mailbot\
-├── app.py              # Streamlit UI\
-├── agent.py            # Agent definition and tools\
-├── credentials.json    # Google OAuth credentials (excluded from Git)\
-├── .env               # Environment variables (excluded from Git)\
-├── .gitignore         # Git ignore rules\
-├── requirements.txt   # Python dependencies\
-└── README.md          # Project documentation\
+Before you start, you'll need:
 
-## 🚀 Setup Instructions
+- Python 3.9 or higher
+- A Google Cloud Project with Gmail API enabled
+- A Groq API key (for Llama 3.3 model)
+- Gmail account
 
-1. Clone the Repository
+## Quick Installation
 
-git clone https://github.com/YOUR_USERNAME/mailbot.git
+# 1. Clone the repository
+git clone https://github.com/yourusername/mailbot.git
 cd mailbot
 
-2. Create Virtual Environment
+# 2. Create virtual environment
+python -m venv .venv
+### On linux
+source .venv/bin/activate  
+### On Windows: 
+.venv\Scripts\activate
 
-python -m venv venv
-source venv/bin/activate  # On Windows: venv\Scripts\activate
-
-3. Install Dependencies
-
+# 3. Install dependencies
 pip install -r requirements.txt
 
-4. Set Up Google Cloud Credentials
+# 4. Set up Google OAuth
+ Download credentials.json from Google Cloud Console and place in project folder
 
-- Go to Google Cloud Console (https://console.cloud.google.com/)
-- Create a new project or select existing
-- Enable Gmail API
-- Create OAuth 2.0 credentials (Desktop app type)
-- Download credentials.json and place in project root
+# 5. Way to run
+Recommended Way (Full AI Features):
+#### source .evn && adk web .
+Another way to do it: Not recommended. The code is still incomplete doesn't provide full features
+#### streamlit run app.py
 
-5. Configure .env
+## Project Structure:
+mailbot/\
+├── agent.py             # Core ADK agent with Gmail integration\
+├── app.py              # Streamlit interface (limited functionality)\
+├── requirements.txt    # Python dependencies\
+├── .env               # Environment variables (DO NOT COMMIT)\
+├── .gitignore         # Git ignore rules\
+├── credentials.json   # Google OAuth credentials (DO NOT COMMIT)\
+└── token.json         # OAuth token cache (DO NOT COMMIT)\
 
-Create a .env file with:
-MY_EMAIL=your_email@gmail.com
-GROQ_API_KEY=gsk_your_groq_api_key_here
+## License
+MIT License
 
-6. Add Yourself as a Test User
-
-- Go to Google Cloud Console -> APIs & Services -> OAuth consent screen
-- Add your email to Test users
-- Click Save
-
-7. Run the Application
-
-streamlit run app.py
-
-Open your browser at http://localhost:8501
-
-## 🎮 How to Use
-
-Option 1: Use the Email Form
-- Enter recipient email
-- Add subject and message
-- Click "Send Email"
-- Authorize Google (first time only)
-- Email sent!
-
-Option 2: Use Natural Language
-- Type a request like "Send an email to test@gmail.com"
-- The AI agent will guide you
-- Confirm the draft
-- Email sent!
-
-## 🔧 Troubleshooting
-
-Error: "Google hasn't verified this app"
-Solution: Add your email to Test users in Google Cloud Console
-
-Error: "ModuleNotFoundError"
-Solution: Run pip install -r requirements.txt
-
-Error: "credentials.json not found"
-Solution: Download from Google Cloud Console and place in project root
-
-## 👤 Author
-
-Sujal Gautam
-- Passionate about cybersecurity and AI
-- From Nepal 🇳🇵
-
-## 📚 Course
-
-Created as the final capstone project for the 12-Day Data Science & ML with GenAI Bootcamp.
-
-## 🤝 Acknowledgments
-
-- Google ADK for the agent framework
-- Groq for providing LLM access
-- Streamlit for the UI framework
-- Mentor for guidance throughout the bootcamp
-
-## 📝 License
-
-MIT License - feel free to use and modify!
-
----
+## Author
+Sujal | Nepal 🇳🇵

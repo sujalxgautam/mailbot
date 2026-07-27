@@ -1,10 +1,23 @@
+
 import streamlit as st
 from agent import root_agent, send_email
+
+warning_text = f"""
+This Streamlit (app.py) doesn't provide the full features yet.
+
+Please run the google adk instead.
+
+Go to terminal and run:
+
+```bash
+source .env && adk web .
+"""
 
 st.set_page_config(page_title="MailBot", page_icon="📧")
 
 st.title("📧 MailBot")
 st.caption("AI-powered email assistant")
+st.warning(warning_text)
 
 # Compose Email
 st.info("Compose Email")
